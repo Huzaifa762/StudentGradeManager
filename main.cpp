@@ -68,7 +68,7 @@ int main() {
                 string roll = ask("Roll: ");
                 string name = ask("Name: ");
                 book.add(Student(roll, name, stod(ask("Marks: "))));
-                cout << "Student added\n";
+                cout << "New feature update for student added successfully message!\n";
             }
             else if (choice == "2") {
                 const Student* s = book.find(ask("Roll: "));
